@@ -1,6 +1,6 @@
 # hcount
 
-![test](https://github.com/Renwa3/h-count/actions/workflows/test.yml/badge.svg)
+![test](https://github.com/Renwa3/hcount/actions/workflows/test.yml/badge.svg)
 
 別ターミナルで実行されたコマンドの回数をリアルタイムにカウントし、ROS 2 のトピックとしてパブリッシュするパッケージです。
 
