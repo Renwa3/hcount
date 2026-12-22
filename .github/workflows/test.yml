@@ -3,10 +3,10 @@ on: push
 jobs:
   test:
     runs-on: ubuntu-latest
-    container: ros:jazzy           #ROS 2 Jazzyの公式コンテナを使う
+    container: ros:jazzy  # ROS 2 Jazzyの公式コンテナを使う
     steps:
       - uses: actions/checkout@v4
         with:
-          path: ros2_ws/src/hcount  #ワークスペースの形でリポジトリを配置
+          path: ros2_ws/src/hcount  # ワークスペースの形でリポジトリを配置
       - name: build and test
-        run: bash -xv ./ros2_ws/src/hcount/test/test.bash $GITHUB_WORKSPACE
+        run: bash -xv ./ros2_ws/src/hcount/test/test.bash "$GITHUB_WORKSPACE/ros2_ws"

@@ -24,7 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-		'publisher = hcount.hcount_publisher:main'
+		'cmd_counter = hcount.cmd_counter:main'
         ],
     },
 )

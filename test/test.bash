@@ -6,7 +6,7 @@ set -eu
 
 ws_dir="${1:-$HOME/ros2_ws}"
 pkg_name="hcount"
-node_name="publisher"
+node_name="cmd_counter"
 
 # ROS 2 環境の読み込みとビルド
 set +u
