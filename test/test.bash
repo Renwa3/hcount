@@ -4,10 +4,9 @@
 
 set -eu
 
-# ワークスペースとパッケージ名の設定（環境に合わせて変更してください）
 ws_dir="${1:-$HOME/ros2_ws}"
-pkg_name="h_count"
-node_name="cmd_counter"
+pkg_name="hcount"
+node_name="publisher"
 
 # ROS 2 環境の読み込みとビルド
 set +u
@@ -17,7 +16,7 @@ colcon build --packages-select "$pkg_name"
 source "$ws_dir/install/setup.bash"
 set -u
 
-# 既存の .bash_history を一時退避（ローカル実行時に履歴を汚さないため）
+# 既存の .bash_history を一時退避
 hist="$HOME/.bash_history"
 backup=$(mktemp)
 log_file=$(mktemp)
@@ -45,7 +44,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-# ノード起動（初期行数 last_lines の読み込み完了を待つ）
+# ノード起動
 ros2 run "$pkg_name" "$node_name" &
 node_pid=$!
 sleep 2
