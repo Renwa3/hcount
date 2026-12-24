@@ -37,7 +37,7 @@ $ cd ~/ros2_ws/src
 $ git clone https://github.com/Renwa3/hcount.git
 $ cd ~/ros2_ws
 $ colcon build --packages-select hcount
-$ source install/setup.bash
+$ source ~/.bashrc
 ```
 
 ## 使い方
@@ -47,14 +47,14 @@ $ source install/setup.bash
 ### 1. ノードを起動する（ターミナル 1）
 
 ```bash
-$ source ~/ros2_ws/install/setup.bash
+$ source ~/.bashrc
 $ ros2 run hcount cmd_counter
 ```
 
 ### 2. トピックの出力を確認する（ターミナル 2）
 
 ```bash
-$ source ~/ros2_ws/install/setup.bash
+$ source ~/.bashrc
 $ ros2 topic echo /cmd_count
 ```
 
